@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-04",
+      "generation": 16,
+      "title": "Eiswende"
+    },
+    {
+      "id": "2026-12-03",
+      "generation": 15,
+      "title": "Traumwirbel"
+    },
+    {
       "id": "2026-12-02",
       "generation": 14,
       "title": "Eiswirbel / Lilawende"
