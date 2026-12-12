@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-12",
+      "generation": 24,
+      "title": "Chromakristall im Morgen"
+    },
+    {
       "id": "2026-12-11",
       "generation": 23,
       "title": "Chromawirbel im Nachhall"
