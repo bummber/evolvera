@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-13",
+      "generation": 25,
+      "title": "Schattenflucht"
+    },
+    {
       "id": "2026-12-12",
       "generation": 24,
       "title": "Chromakristall im Morgen"
