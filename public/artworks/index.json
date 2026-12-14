@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-14",
+      "generation": 26,
+      "title": "Glutflucht"
+    },
+    {
       "id": "2026-12-13",
       "generation": 25,
       "title": "Schattenflucht"
