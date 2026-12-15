@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-15",
+      "generation": 27,
+      "title": "Raumflucht / Schattenfieber"
+    },
+    {
       "id": "2026-12-14",
       "generation": 26,
       "title": "Glutflucht"

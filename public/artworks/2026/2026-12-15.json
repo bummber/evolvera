@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 3,
+  "generatorVersion": "0.4.0",
+  "rendererVersion": "2",
+  "lexiconVersion": "0.2.0",
+  "id": "2026-12-15",
+  "generation": 27,
+  "title": "Raumflucht / Schattenfieber",
+  "description": "Raumflucht / Schattenfieber: 18 Elemente in 2 Ebenen: Struktur Mosaik, Akzent Farbfeld. Geerbt vom älteren Elternwerk Form; vom jüngeren Elternwerk Familie, Familie, Farbe; alles andere neu. Mit CSS-Bewegung.",
+  "timezone": "Europe/Berlin",
+  "scheduledFor": "2026-12-15T01:17:00+01:00",
+  "generatedAt": "2026-12-15T19:40:41.800Z",
+  "runStartedAt": "2026-12-15T19:40:41.250Z",
+  "isCatchUp": false,
+  "seed": "evolvera:0.4.0:2026-12-15:settings-6a0c34a31e77ab6b3204fc165b152f4b06ffdf79c9f2bf646d95ad066e2c4bd7",
+  "inheritanceMode": "traceable",
+  "settingsRevision": 9,
+  "settings": {
+    "inheritanceMode": "traceable",
+    "variation": {
+      "mutationStrength": "calm",
+      "noveltyWindow": 7
+    },
+    "features": {
+      "gradients": "normal",
+      "patterns": "rare",
+      "masks": "rare",
+      "blendModes": "rare",
+      "blurShadow": "rare",
+      "lines": "normal",
+      "curves": "rare",
+      "generativeShapes": "rare",
+      "animation": "rare"
+    },
+    "palette": {
+      "strategies": [
+        "harmonic",
+        "complementary",
+        "monochrome",
+        "free"
+      ],
+      "contrast": "low"
+    },
+    "families": {
+      "geometric": true,
+      "color-field": true,
+      "mosaic": true,
+      "organic": true,
+      "generative": true,
+      "chaotic": true
+    },
+    "composition": {
+      "maxLayers": 3,
+      "symmetry": "normal",
+      "density": "sparse"
+    },
+    "motion": {
+      "intensity": "subtle"
+    },
+    "experimental": {
+      "mutationJumps": false
+    }
+  },
+  "novelty": {
+    "distanceVersion": 1,
+    "contextDigest": "2a447397d7a838eae4ad6c82358238c6dde5a9a3150a2c865c823c51a9aa452c",
+    "distance": 0.382601,
+    "minimumReached": true
+  },
+  "parentIds": [
+    "2026-12-13",
+    "2026-12-14"
+  ],
+  "dna": {
+    "background": "#2b151e",
+    "layers": {
+      "structure": {
+        "family": "mosaic"
+      },
+      "accent": {
+        "family": "color-field"
+      }
+    },
+    "elements": [
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.08,
+        "y": 0.08,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "pulse",
+          "durationSeconds": 40,
+          "amplitude": 0.01298
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.71,
+        "y": 0.08,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "pulse",
+          "durationSeconds": 40,
+          "amplitude": 0.01298
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.29,
+        "y": 0.08,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#c4491a"
+        },
+        "motion": {
+          "kind": "pulse",
+          "durationSeconds": 51,
+          "amplitude": 0.02106
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.5,
+        "y": 0.08,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#c4491a"
+        },
+        "motion": {
+          "kind": "pulse",
+          "durationSeconds": 51,
+          "amplitude": 0.02106
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.08,
+        "y": 0.29,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 0.740628,
+        "fill": {
+          "kind": "solid",
+          "color": "#c4491a"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.71,
+        "y": 0.29,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 0.740628,
+        "fill": {
+          "kind": "solid",
+          "color": "#c4491a"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.29,
+        "y": 0.29,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.5,
+        "y": 0.29,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.08,
+        "y": 0.5,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 0.883009,
+        "fill": {
+          "kind": "solid",
+          "color": "#f48ebe"
+        },
+        "effects": {
+          "blend": "screen"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.71,
+        "y": 0.5,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 0.883009,
+        "fill": {
+          "kind": "solid",
+          "color": "#f48ebe"
+        },
+        "effects": {
+          "blend": "screen"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.29,
+        "y": 0.5,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#f48ebe"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.5,
+        "y": 0.5,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#f48ebe"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.08,
+        "y": 0.71,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.71,
+        "y": 0.71,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.29,
+        "y": 0.71,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#be77a2"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.5,
+        "y": 0.71,
+        "width": 0.21,
+        "height": 0.21,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#be77a2"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "accent",
+        "x": 0,
+        "y": 0.111906,
+        "width": 1,
+        "height": 0.047965,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#e55c9e"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "ellipse",
+        "layer": "accent",
+        "x": 0.155482,
+        "y": 0.742732,
+        "width": 0.273946,
+        "height": 0.158269,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#fff0f8"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      }
+    ]
+  },
+  "titleDna": {
+    "tokens": [
+      "Raum",
+      "flucht",
+      "Schattenfieber"
+    ],
+    "pattern": "pair",
+    "parentFragments": [
+      {
+        "parentId": "2026-12-13",
+        "fragment": "flucht"
+      }
+    ]
+  },
+  "evolution": {
+    "type": "hybrid",
+    "evaluatedParentIds": [
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "decisions": [
+      {
+        "parentId": "2026-12-13",
+        "source": {
+          "path": "elements.3.kind",
+          "value": "ellipse"
+        },
+        "target": {
+          "path": "elements.17.kind",
+          "value": "ellipse"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-13",
+        "source": {
+          "path": "elements.3.width",
+          "value": 0.273946
+        },
+        "target": {
+          "path": "elements.17.width",
+          "value": 0.273946
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-13",
+        "source": {
+          "path": "elements.3.height",
+          "value": 0.158269
+        },
+        "target": {
+          "path": "elements.17.height",
+          "value": 0.158269
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-13",
+        "source": {
+          "path": "elements.3.x",
+          "value": 0.155482
+        },
+        "target": {
+          "path": "elements.17.x",
+          "value": 0.155482
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-13",
+        "source": {
+          "path": "elements.3.y",
+          "value": 0.742732
+        },
+        "target": {
+          "path": "elements.17.y",
+          "value": 0.742732
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-14",
+        "source": {
+          "path": "layers.background.family",
+          "value": "color-field"
+        },
+        "target": {
+          "path": "layers.accent.family",
+          "value": "color-field"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-14",
+        "source": {
+          "path": "layers.structure.family",
+          "value": "mosaic"
+        },
+        "target": {
+          "path": "layers.structure.family",
+          "value": "mosaic"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-14",
+        "source": {
+          "path": "elements.0.fill.color",
+          "value": "#c4491a"
+        },
+        "target": {
+          "path": "elements.4.fill.color",
+          "value": "#c4491a"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      }
+    ],
+    "recipe": {
+      "retry": 0,
+      "inherited": [
+        {
+          "parent": "parentA",
+          "property": "form"
+        },
+        {
+          "parent": "parentB",
+          "property": "family"
+        },
+        {
+          "parent": "parentB",
+          "property": "family"
+        },
+        {
+          "parent": "parentB",
+          "property": "color"
+        }
+      ],
+      "mutationJump": false,
+      "features": {
+        "gradients": false,
+        "patterns": false,
+        "masks": false,
+        "blendModes": true,
+        "blurShadow": false,
+        "lines": false,
+        "curves": false,
+        "generativeShapes": false,
+        "animation": true,
+        "symmetry": true
+      },
+      "anchor": "natural"
+    }
+  }
+}
