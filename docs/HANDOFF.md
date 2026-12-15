@@ -67,12 +67,16 @@ bleiben unversioniert liegen (Betreiber).
   tägliche Prüfung; diese Werke werden weder einzeln belegt noch in die Baseline
   aufgenommen, weil der Neustart sie löscht. Die nächste Sitzung prüft den ersten
   Neustart am 19.12. (Startprompt in `docs/NEXT-START.md`). Grundlage: Der
-  Tagesworkflow prüft und veröffentlicht nur bei Grün; die Baseline duldet Werke nach
-  `frozenThrough` und verlangt nach dem Neustart nur, dass die alten Dateien fehlen.
-  Risiko: Stoppt ein Lauf (Runbook „Lauf ohne Werk“), scheitern auch die Läufe der
-  Folgetage an demselben Werkdatum, bis der Betreiber eine Einstellung ändert
-  (`src/automation/plan.ts` holt fehlende Tage der Reihe nach); für 0.4.0 fand die
-  Simulation keinen solchen Fall.
+  Tagesworkflow pusht das Archivwerk nach den Vorprüfungen (Format, Lint, Typecheck,
+  Vitest) auf `main`; `npm run check`, `worker:test-runtime` und `test:browser`
+  laufen erst danach und sperren nur das Pages-Deployment. Die Baseline duldet Werke
+  nach `frozenThrough` und verlangt nach dem Neustart nur, dass die alten Dateien
+  fehlen. Risiko: Stoppt ein Lauf (Runbook „Lauf ohne Werk“), scheitern auch die
+  Läufe der Folgetage an demselben Werkdatum, bis der Betreiber eine Einstellung
+  ändert (`src/automation/plan.ts` holt fehlende Tage der Reihe nach); für 0.4.0
+  fand die Simulation keinen solchen Fall. Scheitert eine Prüfung nach dem Push,
+  bleibt das Werk auf `main`, und Pages bleibt auf dem alten Stand, bis jemand
+  nachsieht.
 - **Probe Neustart (nur im Speicher, auf `502aea6`, Revision 9, Start 19.12. 01:17
   und 10:30):** Der Plan löscht alle Werke der Serie (lokal 6), holt 25.11. bis 18.12.
   nicht nach, schreibt Generation 1 „Traumfalter im Zwischenraum“ ohne Eltern,
