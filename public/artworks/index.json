@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-18",
+      "generation": 30,
+      "title": "Veluflucht"
+    },
+    {
       "id": "2026-12-17",
       "generation": 29,
       "title": "Sternenflucht im Schweben"
