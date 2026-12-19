@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 3,
+  "generatorVersion": "0.4.0",
+  "rendererVersion": "2",
+  "lexiconVersion": "0.2.0",
+  "id": "2026-12-19",
+  "generation": 1,
+  "title": "Traumfalter im Zwischenraum",
+  "description": "Traumfalter im Zwischenraum: 17 Elemente in 2 Ebenen: Hintergrund generative Struktur, Struktur chaotische Überlagerung. Unabhängiges Ursprungswerk. Statisch.",
+  "timezone": "Europe/Berlin",
+  "scheduledFor": "2026-12-19T01:17:00+01:00",
+  "generatedAt": "2026-12-19T05:28:34.223Z",
+  "runStartedAt": "2026-12-19T05:28:33.514Z",
+  "isCatchUp": false,
+  "seed": "evolvera:0.4.0:2026-12-19:settings-6a0c34a31e77ab6b3204fc165b152f4b06ffdf79c9f2bf646d95ad066e2c4bd7",
+  "inheritanceMode": "traceable",
+  "settingsRevision": 9,
+  "settings": {
+    "inheritanceMode": "traceable",
+    "variation": {
+      "mutationStrength": "calm",
+      "noveltyWindow": 7
+    },
+    "features": {
+      "gradients": "normal",
+      "patterns": "rare",
+      "masks": "rare",
+      "blendModes": "rare",
+      "blurShadow": "rare",
+      "lines": "normal",
+      "curves": "rare",
+      "generativeShapes": "rare",
+      "animation": "rare"
+    },
+    "palette": {
+      "strategies": [
+        "harmonic",
+        "complementary",
+        "monochrome",
+        "free"
+      ],
+      "contrast": "low"
+    },
+    "families": {
+      "geometric": true,
+      "color-field": true,
+      "mosaic": true,
+      "organic": true,
+      "generative": true,
+      "chaotic": true
+    },
+    "composition": {
+      "maxLayers": 3,
+      "symmetry": "normal",
+      "density": "sparse"
+    },
+    "motion": {
+      "intensity": "subtle"
+    },
+    "experimental": {
+      "mutationJumps": false
+    }
+  },
+  "novelty": {
+    "distanceVersion": 1,
+    "contextDigest": "e01bf6c6fa22f3b0fd0fcf7ef295d5d28eec217fa8f7a9267c3eb0c4400c8a6f",
+    "distance": null,
+    "minimumReached": true
+  },
+  "parentIds": [],
+  "dna": {
+    "background": "#111b19",
+    "layers": {
+      "background": {
+        "family": "generative"
+      },
+      "structure": {
+        "family": "chaotic"
+      }
+    },
+    "elements": [
+      {
+        "kind": "circle",
+        "layer": "background",
+        "x": 0.166754,
+        "y": 0.196735,
+        "width": 0.666493,
+        "height": 0.666493,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#00bfb1"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "background",
+        "x": 0.277836,
+        "y": 0.307817,
+        "width": 0.444329,
+        "height": 0.444329,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#00d1c1"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "background",
+        "x": 0.388918,
+        "y": 0.418899,
+        "width": 0.222164,
+        "height": 0.222164,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#00bfb1"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.025047,
+        "y": 0.471371,
+        "width": 0.382725,
+        "height": 0.327264,
+        "rotation": -146,
+        "opacity": 0.676099,
+        "fill": {
+          "kind": "solid",
+          "color": "#4a8e89"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.592228,
+        "y": 0.471371,
+        "width": 0.382725,
+        "height": 0.327264,
+        "rotation": 146,
+        "opacity": 0.676099,
+        "fill": {
+          "kind": "solid",
+          "color": "#4a8e89"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "structure",
+        "x": 0.219808,
+        "y": 0.505189,
+        "width": 0.120082,
+        "height": 0.120082,
+        "rotation": 37,
+        "opacity": 0.654966,
+        "fill": {
+          "kind": "linear",
+          "angle": 179,
+          "stops": [
+            {
+              "color": "#4a8e89",
+              "offset": 0
+            },
+            {
+              "color": "#00e4d1",
+              "offset": 0.5
+            },
+            {
+              "color": "#00bfb1",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "structure",
+        "x": 0.66011,
+        "y": 0.505189,
+        "width": 0.120082,
+        "height": 0.120082,
+        "rotation": -37,
+        "opacity": 0.654966,
+        "fill": {
+          "kind": "linear",
+          "angle": 181,
+          "stops": [
+            {
+              "color": "#4a8e89",
+              "offset": 0
+            },
+            {
+              "color": "#00e4d1",
+              "offset": 0.5
+            },
+            {
+              "color": "#00bfb1",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.362139,
+        "y": 0.231677,
+        "width": 0.18722,
+        "height": 0.254644,
+        "rotation": -97,
+        "opacity": 0.635776,
+        "fill": {
+          "kind": "conic",
+          "angle": 124,
+          "centerX": 0.671869,
+          "centerY": 0.771621,
+          "stops": [
+            {
+              "color": "#00d1c1",
+              "offset": 0
+            },
+            {
+              "color": "#508f8b",
+              "offset": 0.5
+            },
+            {
+              "color": "#00bfb1",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.450641,
+        "y": 0.231677,
+        "width": 0.18722,
+        "height": 0.254644,
+        "rotation": 97,
+        "opacity": 0.635776,
+        "fill": {
+          "kind": "conic",
+          "angle": 236,
+          "centerX": 0.328131,
+          "centerY": 0.771621,
+          "stops": [
+            {
+              "color": "#00bfb1",
+              "offset": 0
+            },
+            {
+              "color": "#508f8b",
+              "offset": 0.5
+            },
+            {
+              "color": "#00d1c1",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "structure",
+        "x": 0.374133,
+        "y": 0.670961,
+        "width": 0.062955,
+        "height": 0.062955,
+        "rotation": -178,
+        "opacity": 0.399705,
+        "fill": {
+          "kind": "radial",
+          "centerX": 0.480234,
+          "centerY": 0.248289,
+          "stops": [
+            {
+              "color": "#4a8e89",
+              "offset": 0
+            },
+            {
+              "color": "#508f8b",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "structure",
+        "x": 0.562912,
+        "y": 0.670961,
+        "width": 0.062955,
+        "height": 0.062955,
+        "rotation": 178,
+        "opacity": 0.399705,
+        "fill": {
+          "kind": "radial",
+          "centerX": 0.519766,
+          "centerY": 0.248289,
+          "stops": [
+            {
+              "color": "#4a8e89",
+              "offset": 0
+            },
+            {
+              "color": "#508f8b",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.281032,
+        "y": 0.752464,
+        "width": 0.08685,
+        "height": 0.065783,
+        "rotation": -98,
+        "opacity": 0.812299,
+        "fill": {
+          "kind": "conic",
+          "angle": 65,
+          "centerX": 0.726463,
+          "centerY": 0.379026,
+          "stops": [
+            {
+              "color": "#00bfb1",
+              "offset": 0
+            },
+            {
+              "color": "#508f8b",
+              "offset": 0.5
+            },
+            {
+              "color": "#00e4d1",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.632118,
+        "y": 0.752464,
+        "width": 0.08685,
+        "height": 0.065783,
+        "rotation": 98,
+        "opacity": 0.812299,
+        "fill": {
+          "kind": "conic",
+          "angle": 295,
+          "centerX": 0.273537,
+          "centerY": 0.379026,
+          "stops": [
+            {
+              "color": "#00e4d1",
+              "offset": 0
+            },
+            {
+              "color": "#508f8b",
+              "offset": 0.5
+            },
+            {
+              "color": "#00bfb1",
+              "offset": 1
+            }
+          ]
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "structure",
+        "x": 0.218899,
+        "y": 0.290322,
+        "width": 0.064767,
+        "height": 0.064767,
+        "rotation": -13,
+        "opacity": 0.787861,
+        "fill": {
+          "kind": "solid",
+          "color": "#4a8e89"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "structure",
+        "x": 0.716334,
+        "y": 0.290322,
+        "width": 0.064767,
+        "height": 0.064767,
+        "rotation": 13,
+        "opacity": 0.787861,
+        "fill": {
+          "kind": "solid",
+          "color": "#4a8e89"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "ellipse",
+        "layer": "structure",
+        "x": 0,
+        "y": 0.073598,
+        "width": 0.191751,
+        "height": 0.124236,
+        "rotation": 0,
+        "opacity": 0.8,
+        "fill": {
+          "kind": "solid",
+          "color": "#e7faf7"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "ellipse",
+        "layer": "structure",
+        "x": 0.808249,
+        "y": 0.073598,
+        "width": 0.191751,
+        "height": 0.124236,
+        "rotation": 0,
+        "opacity": 0.8,
+        "fill": {
+          "kind": "solid",
+          "color": "#e7faf7"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      }
+    ]
+  },
+  "titleDna": {
+    "tokens": [
+      "Traum",
+      "falter",
+      "im",
+      "Zwischenraum"
+    ],
+    "pattern": "phrase",
+    "parentFragments": []
+  },
+  "evolution": {
+    "type": "origin",
+    "evaluatedParentIds": [],
+    "decisions": [],
+    "recipe": {
+      "retry": 0,
+      "inherited": [],
+      "mutationJump": false,
+      "features": {
+        "gradients": true,
+        "patterns": false,
+        "masks": false,
+        "blendModes": false,
+        "blurShadow": false,
+        "lines": false,
+        "curves": false,
+        "generativeShapes": false,
+        "animation": false,
+        "symmetry": true
+      },
+      "anchor": "promoted"
+    }
+  }
+}
