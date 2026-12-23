@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-23",
+      "generation": 5,
+      "title": "Echoschein / Eisströmung"
+    },
+    {
       "id": "2026-12-22",
       "generation": 4,
       "title": "Fernaströmung im Nirgendwo"
