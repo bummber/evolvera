@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2026-12-24",
+      "generation": 6,
+      "title": "Eisströmung"
+    },
+    {
       "id": "2026-12-23",
       "generation": 5,
       "title": "Echoschein / Eisströmung"
