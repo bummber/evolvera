@@ -1,0 +1,1295 @@
+{
+  "schemaVersion": 3,
+  "generatorVersion": "0.4.0",
+  "rendererVersion": "2",
+  "lexiconVersion": "0.2.0",
+  "id": "2026-12-26",
+  "generation": 8,
+  "title": "Eiskristall im Zwischenraum",
+  "description": "Eiskristall im Zwischenraum: 21 Elemente in 2 Ebenen: Struktur geometrische Konstellation, Akzent geometrische Konstellation. Geerbt vom älteren Elternwerk Form, Farbe, Familie; vom jüngeren Elternwerk Form; alles andere neu. Statisch.",
+  "timezone": "Europe/Berlin",
+  "scheduledFor": "2026-12-26T01:17:00+01:00",
+  "generatedAt": "2026-12-26T06:12:03.655Z",
+  "runStartedAt": "2026-12-26T06:12:03.448Z",
+  "isCatchUp": false,
+  "seed": "evolvera:0.4.0:2026-12-26:settings-6a0c34a31e77ab6b3204fc165b152f4b06ffdf79c9f2bf646d95ad066e2c4bd7",
+  "inheritanceMode": "traceable",
+  "settingsRevision": 9,
+  "settings": {
+    "inheritanceMode": "traceable",
+    "variation": {
+      "mutationStrength": "calm",
+      "noveltyWindow": 7
+    },
+    "features": {
+      "gradients": "normal",
+      "patterns": "rare",
+      "masks": "rare",
+      "blendModes": "rare",
+      "blurShadow": "rare",
+      "lines": "normal",
+      "curves": "rare",
+      "generativeShapes": "rare",
+      "animation": "rare"
+    },
+    "palette": {
+      "strategies": [
+        "harmonic",
+        "complementary",
+        "monochrome",
+        "free"
+      ],
+      "contrast": "low"
+    },
+    "families": {
+      "geometric": true,
+      "color-field": true,
+      "mosaic": true,
+      "organic": true,
+      "generative": true,
+      "chaotic": true
+    },
+    "composition": {
+      "maxLayers": 3,
+      "symmetry": "normal",
+      "density": "sparse"
+    },
+    "motion": {
+      "intensity": "subtle"
+    },
+    "experimental": {
+      "mutationJumps": false
+    }
+  },
+  "novelty": {
+    "distanceVersion": 1,
+    "contextDigest": "eec8ef71eb1c21fe3a1cb23b3a4c12a7567d631e7282bbbd66bf6f33573db5ae",
+    "distance": 0.378948,
+    "minimumReached": true
+  },
+  "parentIds": [
+    "2026-12-24",
+    "2026-12-25"
+  ],
+  "dna": {
+    "background": "#dde8ff",
+    "layers": {
+      "structure": {
+        "family": "geometric"
+      },
+      "accent": {
+        "family": "geometric"
+      }
+    },
+    "elements": [
+      {
+        "kind": "polygon",
+        "layer": "structure",
+        "x": 0.107535,
+        "y": 0.102189,
+        "width": 0.150087,
+        "height": 0.150087,
+        "rotation": -45,
+        "opacity": 0.764418,
+        "fill": {
+          "kind": "solid",
+          "color": "#3155c3"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.933013,
+              "y": 0.25
+            },
+            {
+              "x": 0.933013,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.066987,
+              "y": 0.75
+            },
+            {
+              "x": 0.066987,
+              "y": 0.25
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "structure",
+        "x": 0.742378,
+        "y": 0.102189,
+        "width": 0.150087,
+        "height": 0.150087,
+        "rotation": 45,
+        "opacity": 0.764418,
+        "fill": {
+          "kind": "solid",
+          "color": "#3155c3"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.066987,
+              "y": 0.25
+            },
+            {
+              "x": 0.066987,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.933013,
+              "y": 0.75
+            },
+            {
+              "x": 0.933013,
+              "y": 0.25
+            }
+          ]
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.071227,
+        "y": 0.821446,
+        "width": 0.16661,
+        "height": 0.090078,
+        "rotation": 60,
+        "opacity": 0.841664,
+        "fill": {
+          "kind": "solid",
+          "color": "#32377d"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "structure",
+        "x": 0.762163,
+        "y": 0.821446,
+        "width": 0.16661,
+        "height": 0.090078,
+        "rotation": -60,
+        "opacity": 0.841664,
+        "fill": {
+          "kind": "solid",
+          "color": "#32377d"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "structure",
+        "x": 0.43288,
+        "y": 0.342269,
+        "width": 0.096086,
+        "height": 0.096086,
+        "rotation": -45,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#6963a3"
+        },
+        "effects": {
+          "blend": "difference"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.683147,
+              "y": 0.316853
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.683147,
+              "y": 0.683147
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.316853,
+              "y": 0.683147
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.316853,
+              "y": 0.316853
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "structure",
+        "x": 0.471034,
+        "y": 0.342269,
+        "width": 0.096086,
+        "height": 0.096086,
+        "rotation": 45,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#6963a3"
+        },
+        "effects": {
+          "blend": "difference"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.316853,
+              "y": 0.316853
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.316853,
+              "y": 0.683147
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.683147,
+              "y": 0.683147
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.683147,
+              "y": 0.316853
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "structure",
+        "x": 0.132979,
+        "y": 0.092645,
+        "width": 0.065097,
+        "height": 0.065097,
+        "rotation": 75,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#005a92"
+        },
+        "effects": {
+          "blend": "difference"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.671047,
+              "y": 0.328953
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.671047,
+              "y": 0.671047
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.328953,
+              "y": 0.671047
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.328953,
+              "y": 0.328953
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "structure",
+        "x": 0.801924,
+        "y": 0.092645,
+        "width": 0.065097,
+        "height": 0.065097,
+        "rotation": -75,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#005a92"
+        },
+        "effects": {
+          "blend": "difference"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.328953,
+              "y": 0.328953
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.328953,
+              "y": 0.671047
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.671047,
+              "y": 0.671047
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.671047,
+              "y": 0.328953
+            }
+          ]
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "accent",
+        "x": 0.345217,
+        "y": 0.095217,
+        "width": 0.059566,
+        "height": 0.059566,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#110305"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "accent",
+        "x": 0.595217,
+        "y": 0.095217,
+        "width": 0.059566,
+        "height": 0.059566,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#110305"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.276212,
+        "y": 0.526212,
+        "width": 0.197576,
+        "height": 0.197576,
+        "rotation": -60,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#005a92"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.933013,
+              "y": 0.75
+            },
+            {
+              "x": 0.066987,
+              "y": 0.75
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.526212,
+        "y": 0.526212,
+        "width": 0.197576,
+        "height": 0.197576,
+        "rotation": 60,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#005a92"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.066987,
+              "y": 0.75
+            },
+            {
+              "x": 0.933013,
+              "y": 0.75
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.119634,
+        "y": 0.263254,
+        "width": 0.285919,
+        "height": 0.285919,
+        "rotation": 30,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#32377d"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.388426,
+              "y": 0.230636
+            },
+            {
+              "x": 0.146447,
+              "y": 0.146447
+            },
+            {
+              "x": 0.230636,
+              "y": 0.388426
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.230636,
+              "y": 0.611574
+            },
+            {
+              "x": 0.146447,
+              "y": 0.853553
+            },
+            {
+              "x": 0.388426,
+              "y": 0.769364
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.611574,
+              "y": 0.769364
+            },
+            {
+              "x": 0.853553,
+              "y": 0.853553
+            },
+            {
+              "x": 0.769364,
+              "y": 0.611574
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.769364,
+              "y": 0.388426
+            },
+            {
+              "x": 0.853553,
+              "y": 0.146447
+            },
+            {
+              "x": 0.611574,
+              "y": 0.230636
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.594447,
+        "y": 0.263254,
+        "width": 0.285919,
+        "height": 0.285919,
+        "rotation": -30,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#32377d"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.611574,
+              "y": 0.230636
+            },
+            {
+              "x": 0.853553,
+              "y": 0.146447
+            },
+            {
+              "x": 0.769364,
+              "y": 0.388426
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.769364,
+              "y": 0.611574
+            },
+            {
+              "x": 0.853553,
+              "y": 0.853553
+            },
+            {
+              "x": 0.611574,
+              "y": 0.769364
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.388426,
+              "y": 0.769364
+            },
+            {
+              "x": 0.146447,
+              "y": 0.853553
+            },
+            {
+              "x": 0.230636,
+              "y": 0.611574
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.230636,
+              "y": 0.388426
+            },
+            {
+              "x": 0.146447,
+              "y": 0.146447
+            },
+            {
+              "x": 0.388426,
+              "y": 0.230636
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.28057,
+        "y": 0.368697,
+        "width": 0.136888,
+        "height": 0.136888,
+        "rotation": 45,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#110305"
+        },
+        "effects": {
+          "blend": "multiply"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.396067,
+              "y": 0.249084
+            },
+            {
+              "x": 0.146447,
+              "y": 0.146447
+            },
+            {
+              "x": 0.249084,
+              "y": 0.396067
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.249084,
+              "y": 0.603933
+            },
+            {
+              "x": 0.146447,
+              "y": 0.853553
+            },
+            {
+              "x": 0.396067,
+              "y": 0.750916
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.603933,
+              "y": 0.750916
+            },
+            {
+              "x": 0.853553,
+              "y": 0.853553
+            },
+            {
+              "x": 0.750916,
+              "y": 0.603933
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.750916,
+              "y": 0.396067
+            },
+            {
+              "x": 0.853553,
+              "y": 0.146447
+            },
+            {
+              "x": 0.603933,
+              "y": 0.249084
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.582542,
+        "y": 0.368697,
+        "width": 0.136888,
+        "height": 0.136888,
+        "rotation": -45,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#110305"
+        },
+        "effects": {
+          "blend": "multiply"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.603933,
+              "y": 0.249084
+            },
+            {
+              "x": 0.853553,
+              "y": 0.146447
+            },
+            {
+              "x": 0.750916,
+              "y": 0.396067
+            },
+            {
+              "x": 1,
+              "y": 0.5
+            },
+            {
+              "x": 0.750916,
+              "y": 0.603933
+            },
+            {
+              "x": 0.853553,
+              "y": 0.853553
+            },
+            {
+              "x": 0.603933,
+              "y": 0.750916
+            },
+            {
+              "x": 0.5,
+              "y": 1
+            },
+            {
+              "x": 0.396067,
+              "y": 0.750916
+            },
+            {
+              "x": 0.146447,
+              "y": 0.853553
+            },
+            {
+              "x": 0.249084,
+              "y": 0.603933
+            },
+            {
+              "x": 0,
+              "y": 0.5
+            },
+            {
+              "x": 0.249084,
+              "y": 0.396067
+            },
+            {
+              "x": 0.146447,
+              "y": 0.146447
+            },
+            {
+              "x": 0.396067,
+              "y": 0.249084
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.31947,
+        "y": 0.4288,
+        "width": 0.312622,
+        "height": 0.312622,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#005a92"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.344891,
+              "y": 0.286511
+            },
+            {
+              "x": 0.024472,
+              "y": 0.345492
+            },
+            {
+              "x": 0.249029,
+              "y": 0.581545
+            },
+            {
+              "x": 0.206107,
+              "y": 0.904508
+            },
+            {
+              "x": 0.5,
+              "y": 0.763887
+            },
+            {
+              "x": 0.793893,
+              "y": 0.904508
+            },
+            {
+              "x": 0.750971,
+              "y": 0.581545
+            },
+            {
+              "x": 0.975528,
+              "y": 0.345492
+            },
+            {
+              "x": 0.655109,
+              "y": 0.286511
+            }
+          ]
+        }
+      },
+      {
+        "kind": "polygon",
+        "layer": "accent",
+        "x": 0.367908,
+        "y": 0.4288,
+        "width": 0.312622,
+        "height": 0.312622,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#005a92"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        },
+        "shape": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0
+            },
+            {
+              "x": 0.655109,
+              "y": 0.286511
+            },
+            {
+              "x": 0.975528,
+              "y": 0.345492
+            },
+            {
+              "x": 0.750971,
+              "y": 0.581545
+            },
+            {
+              "x": 0.793893,
+              "y": 0.904508
+            },
+            {
+              "x": 0.5,
+              "y": 0.763887
+            },
+            {
+              "x": 0.206107,
+              "y": 0.904508
+            },
+            {
+              "x": 0.249029,
+              "y": 0.581545
+            },
+            {
+              "x": 0.024472,
+              "y": 0.345492
+            },
+            {
+              "x": 0.344891,
+              "y": 0.286511
+            }
+          ]
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "accent",
+        "x": 0.019183,
+        "y": 0.635444,
+        "width": 0.161634,
+        "height": 0.129112,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#110305"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "circle",
+        "layer": "accent",
+        "x": 0.363,
+        "y": 0.003,
+        "width": 0.274,
+        "height": 0.274,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#6963a3"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      },
+      {
+        "kind": "rectangle",
+        "layer": "accent",
+        "x": 0.49,
+        "y": 0.76,
+        "width": 0.2,
+        "height": 0.2,
+        "rotation": 0,
+        "opacity": 1,
+        "fill": {
+          "kind": "solid",
+          "color": "#110305"
+        },
+        "motion": {
+          "kind": "static",
+          "durationSeconds": 30,
+          "amplitude": 0
+        }
+      }
+    ]
+  },
+  "titleDna": {
+    "tokens": [
+      "Eis",
+      "kristall",
+      "im",
+      "Zwischenraum"
+    ],
+    "pattern": "phrase",
+    "parentFragments": [
+      {
+        "parentId": "2026-12-24",
+        "fragment": "Eis"
+      }
+    ]
+  },
+  "evolution": {
+    "type": "hybrid",
+    "evaluatedParentIds": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "decisions": [
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "elements.1.kind",
+          "value": "rectangle"
+        },
+        "target": {
+          "path": "elements.18.kind",
+          "value": "rectangle"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "elements.1.width",
+          "value": 0.161634
+        },
+        "target": {
+          "path": "elements.18.width",
+          "value": 0.161634
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "elements.1.height",
+          "value": 0.129112
+        },
+        "target": {
+          "path": "elements.18.height",
+          "value": 0.129112
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "elements.1.x",
+          "value": 0.019183
+        },
+        "target": {
+          "path": "elements.18.x",
+          "value": 0.019183
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "elements.1.y",
+          "value": 0.635444
+        },
+        "target": {
+          "path": "elements.18.y",
+          "value": 0.635444
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "elements.6.fill.color",
+          "value": "#110305"
+        },
+        "target": {
+          "path": "elements.20.fill.color",
+          "value": "#110305"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-24",
+        "source": {
+          "path": "layers.structure.family",
+          "value": "geometric"
+        },
+        "target": {
+          "path": "layers.accent.family",
+          "value": "geometric"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-25",
+        "source": {
+          "path": "elements.12.kind",
+          "value": "circle"
+        },
+        "target": {
+          "path": "elements.19.kind",
+          "value": "circle"
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-25",
+        "source": {
+          "path": "elements.12.width",
+          "value": 0.274
+        },
+        "target": {
+          "path": "elements.19.width",
+          "value": 0.274
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      },
+      {
+        "parentId": "2026-12-25",
+        "source": {
+          "path": "elements.12.height",
+          "value": 0.274
+        },
+        "target": {
+          "path": "elements.19.height",
+          "value": 0.274
+        },
+        "operation": {
+          "kind": "copy"
+        }
+      }
+    ],
+    "recipe": {
+      "retry": 0,
+      "inherited": [
+        {
+          "parent": "parentA",
+          "property": "form"
+        },
+        {
+          "parent": "parentA",
+          "property": "color"
+        },
+        {
+          "parent": "parentA",
+          "property": "family"
+        },
+        {
+          "parent": "parentB",
+          "property": "form"
+        }
+      ],
+      "mutationJump": false,
+      "features": {
+        "gradients": false,
+        "patterns": false,
+        "masks": false,
+        "blendModes": true,
+        "blurShadow": false,
+        "lines": false,
+        "curves": false,
+        "generativeShapes": true,
+        "animation": false,
+        "symmetry": true
+      },
+      "anchor": "natural"
+    }
+  }
+}
