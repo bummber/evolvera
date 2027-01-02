@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "works": [
     {
+      "id": "2027-01-02",
+      "generation": 15,
+      "title": "Funkelkante"
+    },
+    {
       "id": "2027-01-01",
       "generation": 14,
       "title": "Funkelschein"
